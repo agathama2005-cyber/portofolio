@@ -214,7 +214,7 @@ let cur;links.forEach(a=>{if(document.querySelector(a.hash).getBoundingClientRec
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 
 /* teks mengetik */
-if(!still){const R=['IoT Developer','Embedded System Enthusiast','Robot Mechanical Designer','Computer Engineering Student'];let i=0,n=0,d=1;
+if(!still){const R=['IoT & Embedded Enthusiast','Computer Engineering Student','Robotics Mechanical Designer','Embedded AI Learner'];let i=0,n=0,d=1;
 (function t(){n+=d;$('type').textContent=R[i].slice(0,n);let w=d>0?80:40;
 if(n===R[i].length){d=-1;w=1600}else if(n===0){d=1;i=(i+1)%R.length;w=300}setTimeout(t,w)})()}
 </script>
