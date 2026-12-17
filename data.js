@@ -56,7 +56,7 @@ const PJ = [
 const CT = [
 {c:'Kompetisi',n:'HOLOGY 9.0 2026',d:'Finalis Top 10, cabang HoloPaper',i:'sert-hology.png'},
 {c:'Kompetisi',n:'Sumobot Technocorner UGM 2025',d:'Top 16 nasional',i:'sert-sumobot.png'},
-{c:'Organisasi',n:'Staff Mekanikal R&D ROBOTIIK',d:'ROBOTIIK FILKOM UB',i:'sert-staffrobot.png'},
+{c:'Organisasi',n:'Staff Mekanikal R&D ROBOTIIK',d:'ROBOTIIK FILKOM UB, Apr – Des 2025',i:'sert-staffrobot.png'},
 {c:'Organisasi',n:'Mentor INTRIVIA 2025',d:'HMDTIF FILKOM UB',i:'sert-mentor.png'},
 {c:'Organisasi',n:'Staff Acara ROBOTIIK Beginner 2025',d:'Divisi Acara',i:'sert-robin25.png'},
 {c:'PKL',n:'Praktik Kerja Lapangan',d:'NUSAC Computer Blitar, Okt 2023 – Feb 2024',i:'sert-pkl.png'},
