@@ -9,6 +9,7 @@ const TL = [
 ['2023','Okt 2023 – Feb 2024','PKL di NUSAC Computer Blitar','Memasang dan merawat 20+ komputer serta merakit dan menguji PC pelanggan.'],
 ['2024','2024','Sertifikasi BNSP','Meraih sertifikat kompetensi Teknisi Jaringan dan Sistem Komputer (KKNI Level II).'],
 ['2024','2024','Mulai kuliah di Universitas Brawijaya','Memulai S1 Teknik Komputer.'],
+['2025','Apr – Des 2025','Staff Mekanikal R&D ROBOTIIK','Merancang dan membangun robot sumo 3 kg dari desain hingga prototipe fisik.'],
 ['2025','Agu – Nov 2025','Divisi Acara ROBOTIIK Beginner','Menyusun dan mengelola rangkaian acara bersama panitia.'],
 ['2025','Sep – Nov 2025','Mentor INTRIVIA HMDTIF','Mendampingi dan mengevaluasi tugas mahasiswa baru selama ospek departemen.'],
 ['2026','Jan 2026 – sekarang','PIC Mekanikal R&D ROBOTIIK','Membimbing anggota baru merancang mekanik robot kecil dan mengevaluasi performanya.'],
