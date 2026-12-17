@@ -123,6 +123,8 @@ dialog iframe,dialog video{width:100%;aspect-ratio:16/9;border:0;background:#000
 dialog img{width:100%;border-radius:10px;display:block;margin-bottom:12px}
 @media(max-width:820px){.pill.a{left:-6px}.pill.b{right:0}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+.portrait img.g2{opacity:0;animation:ganti 8s ease-in-out infinite}
+@keyframes ganti{0%,40%,100%{opacity:0}50%,90%{opacity:1}}
 </style>
 </head>
 <body>
@@ -139,7 +141,7 @@ dialog img{width:100%;border-radius:10px;display:block;margin-bottom:12px}
 <div class="btns"><a class="btn p" href="#projects">Lihat proyek</a><a class="btn s" href="assets/CV_Agatha_Triotama.pdf">Unduh CV</a></div>
 <div class="stats"><div class="stat"><b>3,77</b><span>IPK</span></div><div class="stat"><b>Top 10</b><span>Finalis HOLOGY 9.0</span></div><div class="stat"><b>Top 16</b><span>Sumobot Technocorner UGM</span></div></div>
 </div>
-<div class="fig"><span class="pill a">⚡ IoT &amp; Embedded</span><span class="pill b">🤖 Robotik</span><div class="portrait ph"><img src="assets/foto-profil.png" alt="Foto Agatha Triotama" onerror="this.remove()"><span>assets/foto-profil.jpg</span></div></div>
+<div class="fig"><span class="pill a">⚡ IoT &amp; Embedded</span><span class="pill b">🤖 Robotik</span><div class="portrait ph"><img src="assets/foto-profil.png" alt="Foto Agatha Triotama" onerror="this.remove()"><img class="g2" src="assets/foto-profil-2.png" alt="Foto Agatha memakai PDH ROBOTIIK" onerror="this.remove()"><span>assets/foto-profil.jpg</span></div></div>
 </div></header>
 <div class="marquee" aria-hidden="true"><div id="mq"></div></div>
 
