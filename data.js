@@ -31,7 +31,7 @@ const PJ = [
   img:["projek-embed.png"], video:'http://drive.google.com/file/d/1e_St32k0mmm8ofYJb5waY0Yb0ZWL3c3W/view', github:"https://github.com/agathama2005-cyber/Projek-Embedded-System" },
 { n:"High Availability Web Server", c:["Infra"], b:"Tugas Akhir Administrasi Sistem Server",
   d:"Web server berketersediaan tinggi di lingkungan VirtualBox.",
-  t:["Docker", "Ansible", "HAProxy", "LVM"], r:"Implementasi dan dokumentasi (kelompok).",
+  t:["Docker", "Ansible", "HAProxy", "LVM"], r:"Host VM dan load balancer HAProxy di lb-node (kelompok).",
   img:["projek-ass.png"], video:'https://drive.google.com/file/d/1SQvpDB4tGZ0_KXo_x0QhEk3m1Kcyrjij/view', laporan:'PROJEK AKHIR_ASS.pdf' },
 { n:"FICE-MPI-XGBoost", c:["AI"], b:"GEMASTIK 2026 · KTI TIK · Peserta",
   d:"Deteksi dini rumah tangga rentan (hidden poor) di Kota Malang. Recall 90,91% pada ablation study 7 konfigurasi. Proof of concept pada dataset sintetis.",
